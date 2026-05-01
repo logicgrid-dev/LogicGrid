@@ -1,0 +1,11 @@
+Copyright (c) 2026 LogicGrid (logicgrid.dev). All rights reserved.
+
+LogicGrid is free to use, including in commercial products. No license
+key, no trial timer, no usage restrictions.
+
+The source code is proprietary and is not distributed. Redistribution
+of the compiled NuGet packages, reverse engineering, or decompilation
+of the binaries is not permitted.
+
+For questions or written commitments for your team, contact:
+support@logicgrid.dev
